@@ -1,22 +1,59 @@
 # How to Bind Data to the Blazor HeatMap Chart Component
 
-A quick start Blazor project that shows how to bind a two-dimensional array data and JSON data to the Blazor HeatMap Chart component using the row binding and cell binding methods.
- 
-Refer to the following documentation to learn about the Blazor HeatMap Chart component: 
-https://blazor.syncfusion.com/documentation/heatmap-chart/working-with-data
+## Project Overview
+This sample demonstrates how to bind JSON data to the Syncfusion [Blazor HeatMap Chart](https://www.syncfusion.com/blazor-components/blazor-heatmap-chart) component in a .NET 10 Blazor WebAssembly app. The application renders a HeatMap from an array of objects using the row binding method (`AdaptorType.Table`), with the region names on the X axis and the years on the Y axis.
 
+## Features
+- Uses the Syncfusion Blazor `SfHeatMap` component to render the chart.
+- Binds JSON data through the `DataSource` property.
+- Configures the data binding through `HeatMapDataSourceSettings` with `AdaptorType`, `IsJsonData`, and `XDataMapping`.
+- Sets the axis labels through `HeatMapXAxis` and `HeatMapYAxis`.
+- Sets the chart title through `HeatMapTitleSettings`.
+- Customizes the cell colors through `HeatMapPaletteSettings`.
 
-Check out this online example of the Blazor HeatMap Chart component:
-https://blazor.syncfusion.com/demos/heatmap-chart/cell?theme=fluent
-https://blazor.syncfusion.com/demos/heatmap-chart/json-row?theme=fluent
-https://blazor.syncfusion.com/demos/heatmap-chart/json-cell?theme=fluent
+## Prerequisites
+Ensure the following requirements are met before running this project:
+- Visual Studio 2022 or Visual Studio Code
+- .NET 10 SDK
 
+## Installation
 
-Watch the following video to get started with a Blazor Web Assembly app and add Syncfusion Blazor components to it:
-https://www.youtube.com/watch?v=zKU580cOqjg
+### Clone the Repository
+```bash
+git clone https://github.com/SyncfusionExamples/how-to-bind-data-to-the-blazor-heatmap-chart-component.git
+```
 
-## Project prerequisites
-Make sure that you have the compatible versions of [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/ ) and [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later version in your machine before starting to work on this project.
+### Run the Application
+**Visual Studio 2022**
 
-## How to run this application
-To run this application, you need to first clone the `how-to-bind-data-to-the-blazor-heatmap-chart-component` repository and then open it in Visual Studio 2022. Now, simply build and run your project to view the output.
+1. Open the cloned repository folder.
+2. Open the project file `BlazorApp_HeatMap.csproj`.
+3. Restore the NuGet packages by rebuilding the solution.
+4. Build the solution.
+5. Run the application using `Ctrl+F5`.
+6. Verify that the HeatMap chart is displayed.
+
+**Visual Studio Code**
+
+1. Open the cloned repository folder.
+2. In the integrated terminal, restore the NuGet packages:
+
+```bash
+dotnet restore
+```
+
+3. Run the project:
+
+```bash
+dotnet run
+```
+
+4. Open the local URL displayed in the terminal and verify that the HeatMap chart is displayed.
+
+## Support and Feedback
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- Official documentation: [Blazor HeatMap Chart working with data](https://blazor.syncfusion.com/documentation/heatmap-chart/working-with-data)
+
+## License
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
