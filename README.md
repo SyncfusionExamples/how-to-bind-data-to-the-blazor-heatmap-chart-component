@@ -18,11 +18,8 @@ https://blazor.syncfusion.com/demos/heatmap-chart/json-cell
 
 Watch the following video to get started with a Blazor Web Assembly app and add Syncfusion Blazor components to it:
 
-
-## Prerequisites
-
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+## Project prerequisites
+Make sure that you have the compatible versions of [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/ ) and [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later version in your machine before starting to work on this project.
 
 ## How to Run the Project
 
